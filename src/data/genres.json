@@ -1,0 +1,50 @@
+[
+    {
+        "name": "Epic",
+        "description": "A long narrative poem recounting the deeds of a hero or the history of a nation (e.g., The Iliad)."
+    },
+    {
+        "name": "Elegy",
+        "description": "A poem of mourning or reflection, typically lamenting the death of a person."
+    },
+    {
+        "name": "Ode",
+        "description": "A formal, often ceremonious lyric poem that addresses and celebrates a person, place, thing, or idea (e.g., Ode to a Grecian Urn)."
+    },
+    {
+        "name": "Pastoral",
+        "description": "Poetry that idealizes rural life and landscapes, often featuring shepherds (also called Bucolic)."
+    },
+    {
+        "name": "Satire",
+        "description": "Poetry that uses humor, irony, or exaggeration to criticize or mock human foolishness or vice."
+    },
+    {
+        "name": "Ballad",
+        "description": "A narrative poem originally meant to be sung, often telling a tragic or heroic story with a simple rhythm."
+    },
+    {
+        "name": "Aubade",
+        "description": "A poem about the dawn, often concerning lovers parting at sunrise."
+    },
+    {
+        "name": "Epigram",
+        "description": "A very short, witty, and often satirical poem."
+    },
+    {
+        "name": "Confessional",
+        "description": "A 20th-century style focusing on extreme personal details, trauma, and psychological experiences (e.g., Sylvia Plath)."
+    },
+    {
+        "name": "Light Verse",
+        "description": "Poetry intended to be humorous or entertaining rather than serious (e.g., Limericks)."
+    },
+    {
+        "name": "Didactic",
+        "description": "Poetry meant to teach a lesson or moral."
+    },
+    {
+        "name": "Ekphrastic",
+        "description": "A poem written in response to a piece of visual art, like a painting or statue."
+    }
+]

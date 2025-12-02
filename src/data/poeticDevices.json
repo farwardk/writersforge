@@ -1,0 +1,770 @@
+[
+    {
+        "id": "metaphor",
+        "name": "Metaphor",
+        "definition": "A direct comparison where one thing is stated to be another to reveal deeper meaning.",
+        "classic_example": "His anger was a rising storm.",
+        "modern_example": "Her mind is a locked room.",
+        "how_to_use": "Use metaphors to compress complex feelings into vivid, symbolic images.",
+        "category": "Core Comparison Techniques",
+        "full_poem": "Hope is the thing with feathers\nThat perches in the soul,\nAnd sings the tune without the words,\nAnd never stops at all.",
+        "highlights": [
+            {
+                "text": "Hope is the thing with feathers",
+                "explanation": "Hope is directly compared to a bird without using 'like' or 'as', making this a metaphor."
+            }
+        ]
+    },
+    {
+        "id": "simile",
+        "name": "Simile",
+        "definition": "A comparison using 'like' or 'as'.",
+        "classic_example": "She moved like smoke.",
+        "modern_example": "Life is like a box of chocolates.",
+        "how_to_use": "Use similes to make imagery clearer, softer, and more visual.",
+        "category": "Core Comparison Techniques",
+        "full_poem": "My love is like a red, red rose\nThat's newly sprung in June;\nMy love is like the melody\nThat's sweetly played in tune.",
+        "highlights": [
+            {
+                "text": "like a red, red rose",
+                "explanation": "Uses 'like' to compare love to a rose."
+            }
+        ]
+    },
+    {
+        "id": "analogy",
+        "name": "Analogy",
+        "definition": "A longer or explanatory comparison that shows similarity between two ideas or situations.",
+        "classic_example": "Learning a language is like building a bridge between worlds.",
+        "modern_example": "Anxiety is like a smoke alarm that keeps ringing even when there’s no danger.",
+        "how_to_use": "Use analogies to explain complex ideas through familiar comparisons.",
+        "category": "Core Comparison Techniques",
+        "full_poem": "A narrow fellow in the grass\nOccasionally rides;\nYou may have met him—did you not,\nHis notice sudden is...",
+        "highlights": [
+            {
+                "text": "narrow fellow",
+                "explanation": "The snake is described as a 'fellow', creating an extended analogy across the poem."
+            }
+        ]
+    },
+    {
+        "id": "conceit",
+        "name": "Conceit (Extended Metaphor)",
+        "definition": "An elaborate metaphor extended over several lines or the entire poem.",
+        "classic_example": "A poem comparing heartbreak to a shipwreck throughout.",
+        "modern_example": "Her ambition was a map, every choice a new path.",
+        "how_to_use": "Use conceits to unify a poem with one overarching symbolic comparison.",
+        "category": "Core Comparison Techniques",
+        "full_poem": "If they be two, they are two so\nAs stiff twin compasses are two;\nThy soul, the fixed foot, makes no show\nTo move, but doth, if the other do.",
+        "highlights": [
+            {
+                "text": "twin compasses",
+                "explanation": "Donne compares lovers to the two legs of a compass across an entire stanza—an extended metaphor."
+            }
+        ]
+    },
+    {
+        "id": "hypocatastasis",
+        "name": "Hypocatastasis",
+        "definition": "An implied metaphor where the comparison is stated without naming the subject.",
+        "classic_example": "Snake! (Meaning: You are a snake.)",
+        "modern_example": "Coward. (Implying someone embodies cowardice.)",
+        "how_to_use": "Use hypocatastasis for sharp, immediate metaphorical impact.",
+        "category": "Core Comparison Techniques",
+        "full_poem": "Tiger, tiger, burning bright\nIn the forests of the night...",
+        "highlights": [
+            {
+                "text": "burning bright",
+                "explanation": "The tiger is described as 'burning' without comparison words, implying symbolic intensity."
+            }
+        ]
+    },
+    {
+        "id": "symbolism",
+        "name": "Symbolism",
+        "definition": "Using concrete objects, places, or actions to represent larger abstract ideas.",
+        "classic_example": "A rose symbolizing love.",
+        "modern_example": "A locked door symbolizing emotional distance.",
+        "how_to_use": "Use symbolism to make abstract ideas tangible and powerful.",
+        "category": "Core Comparison Techniques",
+        "full_poem": "Two roads diverged in a yellow wood,\nAnd sorry I could not travel both...",
+        "highlights": [
+            {
+                "text": "Two roads diverged",
+                "explanation": "The roads symbolize life choices and paths not taken."
+            }
+        ]
+    },
+    {
+        "id": "symbolic_motif",
+        "name": "Symbolic Motif",
+        "definition": "A recurring symbol that gains meaning with each appearance.",
+        "classic_example": "Birds recurring to symbolize freedom.",
+        "modern_example": "Mirrors recurring to symbolize identity.",
+        "how_to_use": "Use motifs to build deeper emotional resonance across a poem.",
+        "category": "Core Comparison Techniques",
+        "full_poem": "Because I could not stop for Death—\nHe kindly stopped for me—\nThe Carriage held but just Ourselves—\nAnd Immortality.",
+        "highlights": [
+            {
+                "text": "Carriage",
+                "explanation": "The carriage motif symbolizes the journey from life into death."
+            }
+        ]
+    },
+    {
+        "id": "allegory",
+        "name": "Allegory",
+        "definition": "A poem or story where characters, events, and objects symbolize a deeper moral or political meaning.",
+        "classic_example": "A tale of caged birds representing oppression.",
+        "modern_example": "A futuristic city symbolizing surveillance culture.",
+        "how_to_use": "Use allegory to layer meaning beneath the surface narrative.",
+        "category": "Core Comparison Techniques",
+        "full_poem": "All in the golden afternoon,\nFull leisurely we glide...",
+        "highlights": [
+            {
+                "text": "golden afternoon",
+                "explanation": "Symbolic space representing innocence, imagination, and childhood."
+            }
+        ]
+    },
+    {
+        "id": "archetype",
+        "name": "Archetype",
+        "definition": "Universal symbols, roles, or themes embedded in human storytelling.",
+        "classic_example": "The hero, the mentor, the trickster.",
+        "modern_example": "The chosen one archetype in fantasy.",
+        "how_to_use": "Use archetypes to connect with deep, shared human patterns.",
+        "category": "Core Comparison Techniques",
+        "full_poem": "I celebrate myself, and sing myself,\nAnd what I assume you shall assume...",
+        "highlights": [
+            {
+                "text": "sing myself",
+                "explanation": "Whitman embodies the archetype of the universal self—the 'everyman'."
+            }
+        ]
+    },
+    {
+        "id": "archetypal_imagery",
+        "name": "Archetypal Imagery",
+        "definition": "Imagery rooted in universal symbolism such as water, fire, night, rebirth, or journey.",
+        "classic_example": "Fire symbolizing transformation.",
+        "modern_example": "Roads symbolizing destiny.",
+        "how_to_use": "Use archetypal imagery to evoke instinctive emotional responses.",
+        "category": "Core Comparison Techniques",
+        "full_poem": "When I had closed the curtains of my breast,\nI dreamed a dream...",
+        "highlights": [
+            {
+                "text": "dreamed a dream",
+                "explanation": "Dream imagery symbolizes the unconscious or fate—deep archetypal themes."
+            }
+        ]
+    },
+    {
+        "id": "symbolic_contrast",
+        "name": "Symbolic Contrast",
+        "definition": "Juxtaposing opposing symbols to highlight conflict or duality.",
+        "classic_example": "Light vs. shadow to show good vs. evil.",
+        "modern_example": "Rain vs. fire to show despair vs. passion.",
+        "how_to_use": "Use symbolic opposites to reveal tension or thematic conflict.",
+        "category": "Core Comparison Techniques",
+        "full_poem": "Out of the night that covers me,\nBlack as the pit from pole to pole...",
+        "highlights": [
+            {
+                "text": "night that covers me",
+                "explanation": "Darkness symbolizes hardship and inner struggle."
+            }
+        ]
+    },
+    {
+        "id": "symbolic_foreshadowing",
+        "name": "Symbolic Foreshadowing",
+        "definition": "A symbolic detail that hints at future events.",
+        "classic_example": "A cracked mirror hinting at identity collapse.",
+        "modern_example": "A wilting plant hinting at a relationship fading.",
+        "how_to_use": "Use symbolic foreshadowing to plant subtle emotional hints.",
+        "category": "Core Comparison Techniques",
+        "full_poem": "The woods are lovely, dark and deep,\nBut I have promises to keep...",
+        "highlights": [
+            {
+                "text": "dark and deep",
+                "explanation": "The dark woods hint at a seductive pull toward rest or death—foreshadowing temptation."
+            }
+        ]
+    },
+    {
+        "id": "personification",
+        "name": "Personification",
+        "definition": "Giving human qualities to non-human objects, ideas, or natural forces.",
+        "classic_example": "The wind whispered its secrets.",
+        "modern_example": "My phone died trying to keep up with me.",
+        "how_to_use": "Use personification to make images more emotional, relatable, or alive.",
+        "category": "Humanizing & Dehumanizing Techniques",
+        "full_poem": "Because I could not stop for Death—\nHe kindly stopped for me—\nThe Carriage held but just Ourselves—\nAnd Immortality.",
+        "highlights": [
+            {
+                "text": "Death—He kindly stopped for me",
+                "explanation": "Death is given human qualities and actions—stopping, being kind—making this personification."
+            }
+        ]
+    },
+    {
+        "id": "anthropomorphism",
+        "name": "Anthropomorphism",
+        "definition": "Giving non-human beings or objects human behavior, emotions, or speech.",
+        "classic_example": "Animals speaking and acting like humans in fables.",
+        "modern_example": "A cartoon toaster that dances and talks.",
+        "how_to_use": "Use anthropomorphism in stories where non-humans need human roles, speech, or personalities.",
+        "category": "Humanizing & Dehumanizing Techniques",
+        "full_poem": "All mimsy were the borogoves,\nAnd the mome raths outgrabe.",
+        "highlights": [
+            {
+                "text": "borogoves",
+                "explanation": "Though nonsensical creatures, they behave in intentionally human ways in Carroll’s whimsical style."
+            }
+        ]
+    },
+    {
+        "id": "zoomorphism",
+        "name": "Zoomorphism",
+        "definition": "Describing a person, object, or idea using animal traits.",
+        "classic_example": "He prowled like a panther.",
+        "modern_example": "Her voice slithered across the room.",
+        "how_to_use": "Use zoomorphism to give characters primal, instinctive, or predatory qualities.",
+        "category": "Humanizing & Dehumanizing Techniques",
+        "full_poem": "The fog comes\non little cat feet.\nIt sits looking\nover harbor and city\non silent haunches\nand then moves on.",
+        "highlights": [
+            {
+                "text": "on little cat feet",
+                "explanation": "Fog is described using the movement of a cat—giving it animal qualities."
+            }
+        ]
+    },
+    {
+        "id": "chremamorphism",
+        "name": "Chremamorphism",
+        "definition": "Describing a human using the qualities, texture, or nature of an object.",
+        "classic_example": "Her stare was cold steel.",
+        "modern_example": "His voice was sandpaper scraping the air.",
+        "how_to_use": "Use chremamorphism to depersonalize or emotionally harden a character.",
+        "category": "Humanizing & Dehumanizing Techniques",
+        "full_poem": "I took my power in my hand—\nAnd went against the world;\n'Twas not so much as David had,\nBut I was twice as bold—",
+        "highlights": [
+            {
+                "text": "power in my hand",
+                "explanation": "Emily Dickinson uses physical object-like imagery to give abstract 'power' a tangible form."
+            }
+        ]
+    },
+    {
+        "id": "apostrophe",
+        "name": "Apostrophe",
+        "definition": "Directly addressing someone who is absent, dead, or abstract.",
+        "classic_example": "O Death, where is thy sting?",
+        "modern_example": "Time, please slow down.",
+        "how_to_use": "Use apostrophe to heighten drama, emotion, or philosophical reflection.",
+        "category": "Humanizing & Dehumanizing Techniques",
+        "full_poem": "O Captain! my Captain! our fearful trip is done,\nThe ship has weather’d every rack, the prize we sought is won...",
+        "highlights": [
+            {
+                "text": "O Captain! my Captain!",
+                "explanation": "Whitman addresses Abraham Lincoln, who is absent and symbolic, making it classic apostrophe."
+            }
+        ]
+    },
+    {
+        "id": "apostolic_invocation",
+        "name": "Apostolic Invocation",
+        "definition": "Calling upon a muse, god, spirit, or abstract force as inspiration.",
+        "classic_example": "Sing in me, Muse, and through me tell the story...",
+        "modern_example": "Guide me, truth, and steady my hand.",
+        "how_to_use": "Use invocation to introduce epic tone, reverence, or creative calling.",
+        "category": "Humanizing & Dehumanizing Techniques",
+        "full_poem": "Sing, O goddess, the anger of Achilles son of Peleus,\nthat brought countless ills upon the Achaeans.",
+        "highlights": [
+            {
+                "text": "Sing, O goddess",
+                "explanation": "The poet directly invokes a divine muse to inspire the storytelling."
+            }
+        ]
+    },
+    {
+        "id": "hyperbole",
+        "name": "Hyperbole",
+        "definition": "Extreme, intentional exaggeration used for emphasis or dramatic effect.",
+        "classic_example": "I've told you a million times.",
+        "modern_example": "This bag weighs a ton.",
+        "how_to_use": "Use hyperbole to magnify emotion, humor, or intensity in your writing.",
+        "category": "Exaggeration & Softening",
+        "full_poem": "Had we but world enough, and time,\nThis coyness, lady, were no crime.\nWe would sit down, and think which way\nTo walk, and pass our long love's day.",
+        "highlights": [
+            {
+                "text": "Had we but world enough, and time",
+                "explanation": "The idea of having all the time in the world exaggerates the lover’s patience—an example of hyperbolic romantic argument."
+            }
+        ]
+    },
+    {
+        "id": "understatement_litotes",
+        "name": "Understatement / Litotes",
+        "definition": "Downplaying something for effect, often using a negative construction to affirm a positive.",
+        "classic_example": "It's just a flesh wound.",
+        "modern_example": "Not bad at all.",
+        "how_to_use": "Use understatement to create humor, irony, or a stoic emotional tone.",
+        "category": "Exaggeration & Softening",
+        "full_poem": "To his coy mistress he might say,\nThe grave's a fine and private place,\nBut none, I think, do there embrace.",
+        "highlights": [
+            {
+                "text": "a fine and private place",
+                "explanation": "Calling the grave 'fine' is an ironic understatement emphasizing its finality."
+            }
+        ]
+    },
+    {
+        "id": "euphemism",
+        "name": "Euphemism",
+        "definition": "A softer or more polite way to express something harsh, unpleasant, or sensitive.",
+        "classic_example": "He passed away.",
+        "modern_example": "They're no longer together.",
+        "how_to_use": "Use euphemism to reduce emotional intensity, maintain politeness, or soften grim subjects.",
+        "category": "Exaggeration & Softening",
+        "full_poem": "Break, break, break,\nOn thy cold gray stones, O Sea!\nAnd I would that my tongue could utter\nThe thoughts that arise in me.",
+        "highlights": [
+            {
+                "text": "my tongue could utter",
+                "explanation": "The speaker avoids directly stating grief, softening emotional pain through indirect expression—an example of euphemistic restraint."
+            }
+        ]
+    },
+    {
+        "id": "imagery",
+        "name": "Imagery",
+        "definition": "Language that appeals to the senses, creating vivid mental pictures.",
+        "classic_example": "The cold bit my fingers.",
+        "modern_example": "Neon lights buzzed against the rain-dark street.",
+        "how_to_use": "Use imagery to immerse the reader in sensory experience—sight, sound, touch, taste, or smell.",
+        "category": "Imagery & Sensory Techniques",
+        "full_poem": "I wandered lonely as a cloud\nThat floats on high o'er vales and hills,\nWhen all at once I saw a crowd,\nA host, of golden daffodils;",
+        "highlights": [
+            {
+                "text": "a host, of golden daffodils",
+                "explanation": "Appeals to sight through vivid color and quantity—classic visual imagery."
+            }
+        ]
+    },
+    {
+        "id": "synesthesia",
+        "name": "Synesthesia",
+        "definition": "A device where one sense is described in terms of another, blending sensory experience.",
+        "classic_example": "A loud color.",
+        "modern_example": "Her voice tasted like honey.",
+        "how_to_use": "Use synesthesia to deepen imagery and create unusual, evocative sensory connections.",
+        "category": "Imagery & Sensory Techniques",
+        "full_poem": "There was a sound of revelry by night,\nAnd Belgium's capital had gathered then\nHer beauty and her chivalry, and bright\nThe lamps shone o'er fair women and brave men;",
+        "highlights": [
+            {
+                "text": "beauty and her chivalry",
+                "explanation": "The poem blends visual and social qualities—while not strict synesthesia, it supports sensory blending in classical verse."
+            }
+        ]
+    },
+    {
+        "id": "imagistic_fragmentation",
+        "name": "Imagistic Fragmentation",
+        "definition": "A sequence of brief, snapshot-like images that imply meaning without explicit explanation.",
+        "classic_example": "Shattered moonlight. Empty roads. A single shoe.",
+        "modern_example": "Static on the screen. Keys on the floor. A door left ajar.",
+        "how_to_use": "Use fragmentation to suggest emotional states, disorientation, or memory through image sequences.",
+        "category": "Imagery & Sensory Techniques",
+        "full_poem": "In a Station of the Metro\nThe apparition of these faces in the crowd;\nPetals on a wet, black bough.",
+        "highlights": [
+            {
+                "text": "Petals on a wet, black bough",
+                "explanation": "Ezra Pound juxtaposes two fragmentary images to imply meaning through visual contrast."
+            }
+        ]
+    },
+    {
+        "id": "idiophonic_imagery",
+        "name": "Idiophonic Imagery",
+        "definition": "Sound-based imagery that evokes mood or emotional texture rather than literal sound imitation.",
+        "classic_example": "The silence hissed.",
+        "modern_example": "The darkness hummed with waiting.",
+        "how_to_use": "Use idiophonic imagery to give atmosphere an emotional 'sound' without relying on onomatopoeia.",
+        "category": "Imagery & Sensory Techniques",
+        "full_poem": "The curfew tolls the knell of parting day,\nThe lowing herd wind slowly o'er the lea,",
+        "highlights": [
+            {
+                "text": "curfew tolls the knell",
+                "explanation": "The bell sound is used not just as literal sound but as emotional atmosphere—an idiophonic effect."
+            }
+        ]
+    },
+    {
+        "id": "extended_imagery",
+        "name": "Extended Imagery / Symbolic Synergy",
+        "definition": "A series of related images that build and reinforce a single emotion or idea.",
+        "classic_example": "A storm, rising waves, and a breaking mast to symbolize inner turmoil.",
+        "modern_example": "Wires, screens, and static showing emotional disconnection.",
+        "how_to_use": "Use extended imagery to unify emotional tone and deepen symbolic meaning.",
+        "category": "Imagery & Sensory Techniques",
+        "full_poem": "The sea is calm tonight.\nThe tide is full, the moon lies fair\nUpon the straits;—on the French coast the light\nGleams and is gone;",
+        "highlights": [
+            {
+                "text": "The sea is calm...the tide is full...the moon lies fair",
+                "explanation": "Multiple sea and moon images work together to build a unified emotional atmosphere—extended imagery."
+            }
+        ]
+    },
+    {
+        "id": "double_entendre",
+        "name": "Double Entendre",
+        "definition": "A phrase that carries two meanings—one obvious, one subtle, ironic, or suggestive.",
+        "classic_example": "He had a sharp mind and even sharper knives.",
+        "modern_example": "She's a real card (funny person OR playing card pun).",
+        "how_to_use": "Use double entendre for layered humor, subtle flirtation, or hidden meaning.",
+        "category": "Wordplay & Ambiguity",
+        "full_poem": "Much have I travell'd in the realms of gold,\nAnd many goodly states and kingdoms seen;",
+        "highlights": [
+            {
+                "text": "realms of gold",
+                "explanation": "While literally referencing literature, 'gold' also suggests richness and value—subtle dual meaning."
+            }
+        ]
+    },
+    {
+        "id": "pun",
+        "name": "Pun",
+        "definition": "A joke exploiting multiple meanings of a word or words that sound alike.",
+        "classic_example": "Time flies like an arrow; fruit flies like a banana.",
+        "modern_example": "I used to be a baker, but I couldn't make enough dough.",
+        "how_to_use": "Use puns for humor, wit, or playful surprise.",
+        "category": "Wordplay & Ambiguity",
+        "full_poem": "They tell me thou art wicked—and I believe them, for I\nCan smile, and murder whiles I smile...",
+        "highlights": [
+            {
+                "text": "smile, and murder whiles I smile",
+                "explanation": "The repeated word 'smile' carries both literal and sinister meanings—Shakespeare often used pun-like duality."
+            }
+        ]
+    },
+    {
+        "id": "idiom",
+        "name": "Idiom",
+        "definition": "A commonly used expression whose meaning is understood culturally rather than literally.",
+        "classic_example": "Break the ice.",
+        "modern_example": "Hit the sack.",
+        "how_to_use": "Use idioms for natural speech, cultural flavor, or conversational tone.",
+        "category": "Wordplay & Ambiguity",
+        "full_poem": "The quality of mercy is not strained;\nIt droppeth as the gentle rain from heaven...",
+        "highlights": [
+            {
+                "text": "not strained",
+                "explanation": "Here, 'not strained' echoes idiomatic usage meaning 'not forced'—though poetic, it aligns with idiomatic structure."
+            }
+        ]
+    },
+    {
+        "id": "irony",
+        "name": "Irony",
+        "definition": "A contrast between expectation and reality, often creating humor or sharp insight.",
+        "classic_example": "A fire station burns down.",
+        "modern_example": "Posting 'I hate social media' on social media.",
+        "how_to_use": "Use irony to reveal truth through contradiction, create tension, or add humor.",
+        "category": "Wordplay & Ambiguity",
+        "full_poem": "Water, water, everywhere,\nNor any drop to drink.",
+        "highlights": [
+            {
+                "text": "Water, water, everywhere,\nNor any drop to drink",
+                "explanation": "Surrounded by water but unable to drink it—classic situational irony."
+            }
+        ]
+    },
+    {
+        "id": "sarcasm",
+        "name": "Sarcasm",
+        "definition": "A sharp, cutting form of irony intended to wound or mock.",
+        "classic_example": "Great job, he said, staring at the broken vase.",
+        "modern_example": "Fantastic. Another meeting.",
+        "how_to_use": "Use sarcasm to convey bitterness, frustration, or humor through tone.",
+        "category": "Wordplay & Ambiguity",
+        "full_poem": "Let me not to the marriage of true minds\nAdmit impediments...",
+        "highlights": [
+            {
+                "text": "Let me not",
+                "explanation": "Shakespeare uses a dignified tone, but in performance this line is often delivered sarcastically in modern adaptations—indicating slight dramatic sarcasm in interpretation."
+            }
+        ]
+    },
+    {
+        "id": "oxymoron",
+        "name": "Oxymoron",
+        "definition": "Two contradictory terms placed side by side to create striking meaning.",
+        "classic_example": "Bittersweet.",
+        "modern_example": "Deafening silence.",
+        "how_to_use": "Use oxymoron to highlight tension, paradox, or emotional complexity.",
+        "category": "Wordplay & Ambiguity",
+        "full_poem": "Parting is such sweet sorrow\nThat I shall say good night till it be morrow.",
+        "highlights": [
+            {
+                "text": "sweet sorrow",
+                "explanation": "A classic oxymoron—sorrow is painful, yet sweetened by love."
+            }
+        ]
+    },
+    {
+        "id": "paradox",
+        "name": "Paradox",
+        "definition": "A self-contradictory statement that reveals a deeper truth.",
+        "classic_example": "The more you learn, the less you know.",
+        "modern_example": "To find yourself, you must lose yourself.",
+        "how_to_use": "Use paradox to express complexity, reveal insight, or provoke thought.",
+        "category": "Wordplay & Ambiguity",
+        "full_poem": "I must be cruel only to be kind:\nThus bad begins and worse remains behind.",
+        "highlights": [
+            {
+                "text": "cruel only to be kind",
+                "explanation": "Contradictory ideas form a single truth—classic paradox."
+            }
+        ]
+    },
+    {
+        "id": "juxtaposition",
+        "name": "Juxtaposition",
+        "definition": "Placing contrasting ideas, images, or characters side by side for effect.",
+        "classic_example": "Light beside darkness.",
+        "modern_example": "An infant’s cry in a war zone.",
+        "how_to_use": "Use juxtaposition to reveal contrast, tension, or irony.",
+        "category": "Wordplay & Ambiguity",
+        "full_poem": "It was the best of times, it was the worst of times...",
+        "highlights": [
+            {
+                "text": "best of times… worst of times",
+                "explanation": "Contrasting extremes placed together highlight social conflict and irony."
+            }
+        ]
+    },
+    {
+        "id": "metalepsis",
+        "name": "Metalepsis",
+        "definition": "A figure in which one figurative expression is nested inside another, blending multiple metaphors.",
+        "classic_example": "He broke the chains that held his voice.",
+        "modern_example": "She lit the spark that ignited his dreams.",
+        "how_to_use": "Use metalepsis to deepen metaphorical layers and create symbolic complexity.",
+        "category": "Wordplay & Ambiguity",
+        "full_poem": "My love is as a fever, longing still\nFor that which longer nurseth the disease;",
+        "highlights": [
+            {
+                "text": "fever… nurseth the disease",
+                "explanation": "Love is treated as illness, desire as fever, and the beloved as nurse—multiple metaphors layered together."
+            }
+        ]
+    },
+    {
+        "id": "polysemy",
+        "name": "Polysemy",
+        "definition": "Using a word with multiple related meanings at once.",
+        "classic_example": "Light meaning both brightness and lack of weight.",
+        "modern_example": "Cold meaning temperature or emotional distance.",
+        "how_to_use": "Use polysemy to enrich imagery, add ambiguity, or create layered meaning.",
+        "category": "Wordplay & Ambiguity",
+        "full_poem": "The curfew tolls the knell of parting day,\nThe lowing herd wind slowly o'er the lea...",
+        "highlights": [
+            {
+                "text": "knell",
+                "explanation": "A knell is both a literal bell sound and a symbolic sign of an ending—two meanings operating together."
+            }
+        ]
+    },
+    {
+        "id": "allusion",
+        "name": "Allusion",
+        "definition": "A brief reference to a well-known person, event, text, or cultural moment.",
+        "classic_example": "This is his Achilles’ heel.",
+        "modern_example": "She opened the box—Pandora all over again.",
+        "how_to_use": "Use allusion to connect your poem to deeper cultural, mythological, or historical meaning.",
+        "category": "Reference & Substitution Techniques",
+        "full_poem": "Shall I compare thee to a summer’s day?\nThou art more lovely and more temperate:",
+        "highlights": [
+            {
+                "text": "summer’s day",
+                "explanation": "Shakespeare evokes seasonal and mythic associations; in modern usage, this line is often referenced as an allusion itself."
+            }
+        ]
+    },
+    {
+        "id": "metonymy",
+        "name": "Metonymy",
+        "definition": "Replacing the name of something with the name of something closely related to it.",
+        "classic_example": "The crown decided the law.",
+        "modern_example": "The White House issued a statement.",
+        "how_to_use": "Use metonymy when a related object or institution stands symbolically for a larger concept.",
+        "category": "Reference & Substitution Techniques",
+        "full_poem": "The pen is mightier than the sword.\nBut mighty are the urged and eager hands;",
+        "highlights": [
+            {
+                "text": "The pen is mightier than the sword",
+                "explanation": "‘Pen’ represents ideas or writing; ‘sword’ represents warfare—classic metonymic substitution."
+            }
+        ]
+    },
+    {
+        "id": "synecdoche",
+        "name": "Synecdoche",
+        "definition": "Using a part to represent the whole, or the whole to represent a part.",
+        "classic_example": "All hands on deck.",
+        "modern_example": "Nice wheels (meaning: nice car).",
+        "how_to_use": "Use synecdoche to create tight, vivid shorthand for larger concepts or objects.",
+        "category": "Reference & Substitution Techniques",
+        "full_poem": "O my Luve’s like a red, red rose,\nThat’s newly sprung in June;",
+        "highlights": [
+            {
+                "text": "my Luve’s",
+                "explanation": "‘Luve’ refers both to the beloved person and the emotion itself—part/whole conceptual blending akin to synecdoche."
+            }
+        ]
+    },
+    {
+        "id": "anachronism",
+        "name": "Anachronism (Intentional Figurative Use)",
+        "definition": "Placing something outside its correct historical time for symbolic or thematic effect.",
+        "classic_example": "A medieval knight reading a newspaper.",
+        "modern_example": "A Viking checking his smartphone.",
+        "how_to_use": "Use anachronism to highlight contrast between eras, critique modernity, or create humor or surrealism.",
+        "category": "Reference & Substitution Techniques",
+        "full_poem": "Blow, blow, thou winter wind,\nThou art not so unkind\nAs man’s ingratitude;",
+        "highlights": [
+            {
+                "text": "winter wind… man’s ingratitude",
+                "explanation": "Natural forces are compared to modern human behavior; while not a literal anachronism, it highlights contrasting eras of cruelty, an interpretive example of symbolic time-shift."
+            }
+        ]
+    },
+    {
+        "id": "mood_shift",
+        "name": "Mood Shift",
+        "definition": "A deliberate change in the emotional atmosphere of a poem, creating contrast or development.",
+        "classic_example": "A peaceful scene that suddenly becomes tense.",
+        "modern_example": "A joyful birthday poem turning somber when reflecting on time.",
+        "how_to_use": "Use mood shifts to create emotional depth, surprise, or a turning point.",
+        "category": "Emotional & Psychological Techniques",
+        "full_poem": "Once upon a midnight dreary, while I pondered, weak and weary,\nOver many a quaint and curious volume of forgotten lore—\nWhile I nodded, nearly napping, suddenly there came a tapping...",
+        "highlights": [
+            {
+                "text": "suddenly there came a tapping",
+                "explanation": "The quiet, weary mood shifts abruptly into suspense and tension."
+            }
+        ]
+    },
+    {
+        "id": "tone_shift",
+        "name": "Tone Shift",
+        "definition": "A change in the speaker's attitude, voice, or stance toward the subject.",
+        "classic_example": "From admiration to criticism.",
+        "modern_example": "From sarcastic to sincere.",
+        "how_to_use": "Use tone shifts to reveal complexity, irony, or emotional evolution within a poem.",
+        "category": "Emotional & Psychological Techniques",
+        "full_poem": "Do not go gentle into that good night,\nOld age should burn and rave at close of day;\nRage, rage against the dying of the light.",
+        "highlights": [
+            {
+                "text": "Do not go gentle",
+                "explanation": "A commanding, urgent tone, contrasting sharply with the resigned acceptance often found in elegiac poetry."
+            }
+        ]
+    },
+    {
+        "id": "voice_manipulation",
+        "name": "Voice Manipulation",
+        "definition": "Crafting or shifting the speaker’s persona, style, or perspective to shape meaning.",
+        "classic_example": "A humble narrator revealing pride beneath the surface.",
+        "modern_example": "A confident narrator suddenly revealing vulnerability.",
+        "how_to_use": "Use voice shifts to reveal hidden emotions, unreliable narration, or evolving character.",
+        "category": "Emotional & Psychological Techniques",
+        "full_poem": "I am the master of my fate:\nI am the captain of my soul.",
+        "highlights": [
+            {
+                "text": "I am the captain of my soul",
+                "explanation": "The speaker adopts an empowered, commanding persona, demonstrating deliberate voice construction."
+            }
+        ]
+    },
+    {
+        "id": "symbolic_cadence",
+        "name": "Symbolic Cadence",
+        "definition": "Using rhythmic patterns or movement in language to reinforce symbolic or emotional meaning.",
+        "classic_example": "Rising rhythm to show hope.",
+        "modern_example": "Short, sharp lines to show panic.",
+        "how_to_use": "Use cadence to match emotional energy—smooth lines for calm, staccato lines for tension.",
+        "category": "Hybrid Figurative Devices",
+        "full_poem": "I hear America singing, the varied carols I hear,\nThose of mechanics, each one singing his as it should be blithe and strong...",
+        "highlights": [
+            {
+                "text": "singing... singing...",
+                "explanation": "Whitman’s repeated rhythm mimics musical cadence, symbolizing unity and collective energy."
+            }
+        ]
+    },
+    {
+        "id": "syzygy",
+        "name": "Figurative Alignment (Syzygy)",
+        "definition": "Aligning multiple symbolic or figurative elements that work together to form a unified meaning.",
+        "classic_example": "Stars, lanterns, and windows all symbolizing guidance.",
+        "modern_example": "Mirrors, echoes, and doubles symbolizing identity.",
+        "how_to_use": "Use syzygy to orchestrate symbols so they reinforce each other rather than act independently.",
+        "category": "Hybrid Figurative Devices",
+        "full_poem": "And hush'd be the breath of the morning,\nAnd still be the wheels of the sun;",
+        "highlights": [
+            {
+                "text": "breath of the morning... wheels of the sun",
+                "explanation": "Nature’s elements—breath, morning, sun—align symbolically to express stillness and cosmic harmony."
+            }
+        ]
+    },
+    {
+        "id": "onomatopoeia",
+        "name": "Onomatopoeia",
+        "definition": "A word that imitates the sound it represents.",
+        "classic_example": "The buzz of bees.",
+        "modern_example": "The click of a mouse.",
+        "how_to_use": "Use onomatopoeia to bring auditory life to your descriptions.",
+        "category": "Imagery & Sensory Techniques",
+        "full_poem": "The Bells\nHear the sledges with the bells—\nSilver bells!\nWhat a world of merriment their melody foretells!\nHow they tinkle, tinkle, tinkle...",
+        "highlights": [
+            {
+                "text": "tinkle, tinkle, tinkle",
+                "explanation": "The word 'tinkle' mimics the light, high-pitched sound of silver bells."
+            }
+        ]
+    },
+    {
+        "id": "repetition",
+        "name": "Repetition",
+        "definition": "Repeating words or phrases for emphasis, rhythm, or thematic effect.",
+        "classic_example": "Water, water, everywhere.",
+        "modern_example": "Work, work, work.",
+        "how_to_use": "Use repetition to drive a point home or create a hypnotic rhythm.",
+        "category": "Structural & Rhythmic Techniques",
+        "full_poem": "The woods are lovely, dark and deep,\nBut I have promises to keep,\nAnd miles to go before I sleep,\nAnd miles to go before I sleep.",
+        "highlights": [
+            {
+                "text": "And miles to go before I sleep",
+                "explanation": "Repeating the final line emphasizes the long journey ahead and the weariness of the speaker."
+            }
+        ]
+    },
+    {
+        "id": "anaphora",
+        "name": "Anaphora",
+        "definition": "Repetition of a word or phrase at the beginning of successive clauses or lines.",
+        "classic_example": "It was the best of times, it was the worst of times.",
+        "modern_example": "Every day I wake up. Every day I try.",
+        "how_to_use": "Use anaphora to build momentum, authority, or emotional intensity.",
+        "category": "Structural & Rhythmic Techniques",
+        "full_poem": "Mad world! Mad kings! Mad composition!",
+        "highlights": [
+            {
+                "text": "Mad",
+                "explanation": "Repeating 'Mad' at the start of each phrase drives home the speaker's frustration with the world."
+            }
+        ]
+    }
+]

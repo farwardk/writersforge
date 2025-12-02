@@ -1,0 +1,25 @@
+{
+  "hash": "92821f32",
+  "configHash": "332ca629",
+  "lockfileHash": "1d71ad2f",
+  "browserHash": "f7fd1cbe",
+  "optimized": {
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "a61cd7df",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "0a06bf97",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-5HG46X4L": {
+      "file": "chunk-5HG46X4L.js"
+    }
+  }
+}
